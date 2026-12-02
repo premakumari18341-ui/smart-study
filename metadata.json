@@ -1,0 +1,6 @@
+{
+  "name": "Smart Study",
+  "description": "Smart Study – Your Smart Learning Partner (पढ़ो • सीखो • आगे बढ़ो). Phase 2 educational Android app with GYAAN (ज्ञान) AI Teacher UI, Gyaan Notes Generator + PDF export, Level 1–4 NCERT/SCERT/CBSE library, Chapter Tests, Points & Rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Smart Study</string>
+    <string name="tagline_hi">पढ़ो • सीखो • आगे बढ़ो</string>
+    <string name="tagline_en">Learn • Practice • Grow</string>
+    <string name="hero_heading">Smart Study – Your Smart Learning Partner</string>
+    <string name="cd_smart_study_logo">Smart Study educational emblem</string>
+    <string name="cd_hero_student">Student learning illustration</string>
+    <string name="cd_ai_preview">AI Teacher preview robot</string>
+</resources>
